@@ -11,7 +11,8 @@ openai.api_key = os.getenv("OPENAI_API_KEY")
 
 def chat_with_gpt(prompt):
     response = openai.ChatCompletion.create(
-        model="gpt-3.5-turbo",
+        model="gpt-6-luna",
+        reasoning_effort="none",
         messages=[{"role": "user", "content": prompt}]
     )
 
